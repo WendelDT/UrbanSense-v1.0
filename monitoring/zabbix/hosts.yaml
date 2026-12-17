@@ -1,0 +1,141 @@
+zabbix_export:
+  version: '7.0'
+  host_groups:
+    - uuid: 9b6c2a02b58f48bdace6a158d4d75bdf
+      name: UrbanSense-IoT
+  hosts:
+    - host: URB-01
+      name: URB-01
+      description: URB-01-Gateway
+      templates:
+        - name: 'ICMP Ping'
+      groups:
+        - name: UrbanSense-IoT
+      interfaces:
+        - ip: 10.10.10.11
+          interface_ref: if1
+      items:
+        - name: 'Estado operacional do gateway'
+          type: TRAP
+          key: urbansense.gateway.status
+          delay: '0'
+          allowed_hosts: 10.10.10.11
+          tags:
+            - tag: component
+              value: operacional
+            - tag: service
+              value: gateway
+      inventory_mode: DISABLED
+    - host: URB-02
+      name: URB-02
+      description: 'URB-02 — Iluminação'
+      templates:
+        - name: 'ICMP Ping'
+      groups:
+        - name: UrbanSense-IoT
+      interfaces:
+        - ip: 10.10.10.12
+          interface_ref: if1
+      items:
+        - name: 'Consumo energético da iluminação'
+          type: TRAP
+          key: urbansense.iluminacao.potencia
+          delay: '0'
+          allowed_hosts: 10.10.10.12
+          units: w
+          tags:
+            - tag: component
+              value: operacional
+            - tag: service
+              value: iluminiacao
+      inventory_mode: DISABLED
+    - host: URB-03
+      name: URB-03
+      description: 'URB-03 — Wi-Fi'
+      templates:
+        - name: 'ICMP Ping'
+      groups:
+        - name: UrbanSense-IoT
+      interfaces:
+        - ip: 10.10.10.13
+          interface_ref: if1
+      items:
+        - name: 'Usuários conectados ao Wi-Fi'
+          type: TRAP
+          key: urbansense.wifi.usuarios
+          delay: '0'
+          allowed_hosts: 10.10.10.13
+          tags:
+            - tag: component
+              value: operacional
+            - tag: service
+              value: Wi-Fi
+      inventory_mode: DISABLED
+    - host: URB-04
+      name: URB-04
+      description: 'URB-04 — Semáforo'
+      templates:
+        - name: 'ICMP Ping'
+      groups:
+        - name: UrbanSense-IoT
+      interfaces:
+        - ip: 10.10.10.14
+          interface_ref: if1
+      items:
+        - name: 'Estado operacional do semáforo'
+          type: TRAP
+          key: urbansense.semaforo.status
+          delay: '0'
+          allowed_hosts: 10.10.10.14
+          tags:
+            - tag: component
+              value: operacional
+            - tag: service
+              value: semaforo
+      inventory_mode: DISABLED
+    - host: URB-05
+      name: URB-05
+      description: 'URB-05 — Reservatório'
+      templates:
+        - name: 'ICMP Ping'
+      groups:
+        - name: UrbanSense-IoT
+      interfaces:
+        - ip: 10.10.10.15
+          interface_ref: if1
+      items:
+        - name: 'Nível do reservatório'
+          type: TRAP
+          key: urbansense.reservatorio.nivel
+          delay: '0'
+          allowed_hosts: 10.10.10.15
+          units: '%'
+          tags:
+            - tag: component
+              value: operacional
+            - tag: service
+              value: reservatorio
+      inventory_mode: DISABLED
+    - host: URB-06
+      name: URB-06
+      description: 'URB-06 - Bombeamento'
+      templates:
+        - name: 'ICMP Ping'
+      groups:
+        - name: UrbanSense-IoT
+      interfaces:
+        - ip: 10.10.10.16
+          interface_ref: if1
+      items:
+        - name: 'Vazão do bombeamento'
+          type: TRAP
+          key: urbansense.bombeamento.vazao
+          delay: '0'
+          allowed_hosts: 10.10.10.16
+          units: L/min
+          tags:
+            - tag: component
+              value: operaciona
+            - tag: service
+              value: bombeamento
+      inventory_mode: DISABLED

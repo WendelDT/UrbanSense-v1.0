@@ -1,0 +1,22 @@
+# Arquivos originais do laboratório e documentação interna
+/.local/
+/AGENTS.md
+/Backup/
+/Código/
+/Dashboard Grafana/
+/Imagens/
+/resumo_abstract.txt
+layout_pnetlab_dark.png
+*.tar.gz
+*.sql
+*.sql.gz
+*.db
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+desktop.ini
+Thumbs.db
+__pycache__/
+*.pyc
