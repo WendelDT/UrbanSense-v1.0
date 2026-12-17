@@ -67,5 +67,5 @@ Possíveis próximos passos incluem automatizar os cenários de falha, testar al
 
 ---
 
-Projeto em grupo desenvolvido e apresentado na disciplina **Tópicos em Gestão e Inovação** do Programa de Pós-Graduação em Tecnologias da Informação e Comunicação da UFSC. Contato técnico do repositório · [Wendel Diego Taveri](https://github.com/WendelDT).
+Projeto em grupo desenvolvido e apresentado na disciplina **Tópicos em Gestão e Inovação** do Programa de Pós-Graduação em Tecnologias da Informação e Comunicação da UFSC. Contato técnico do repositório · [Wendel Diego Taveri](https://github.com/WendelDT), ou tiworks@outlook.com.
 
